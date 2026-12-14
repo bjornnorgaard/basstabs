@@ -4,7 +4,7 @@
 services:
   web:
     image:
-      tag: "26.12.14-23.23-97d280a"
+      tag: "26.12.14-23.53-8cd2e03"
       repository: ghcr.io/bjornnorgaard/basstabs/webapp
     ports:
       - name: http
