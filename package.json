@@ -63,6 +63,6 @@
 		"@codemirror/search": "^6.7.3",
 		"@codemirror/state": "^6.7.6",
 		"@codemirror/view": "^6.44.2",
-		"firebase": "^13.4.0"
+		"firebase": "^13.5.1"
 	}
 }
