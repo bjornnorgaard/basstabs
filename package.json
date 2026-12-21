@@ -28,7 +28,7 @@
 		"@skeletonlabs/skeleton": "^5.0.6",
 		"@skeletonlabs/skeleton-svelte": "^5.0.7",
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/kit": "^3.5.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^26.6.11",
